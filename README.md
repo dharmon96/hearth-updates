@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="#set-it-up">Set it up</a> &nbsp;·&nbsp;
+  <a href="#just-a-tv-no-computer-untested">Just a TV</a> &nbsp;·&nbsp;
   <a href="#what-its-like">What it's like</a> &nbsp;·&nbsp;
   <a href="#watch-away-from-home">Away from home</a> &nbsp;·&nbsp;
   <a href="#if-something-isnt-right">Help</a>
@@ -23,7 +24,7 @@
 
 | You need | Good to know |
 | --- | --- |
-| **A computer that stays on** | Windows, Mac or Linux, on the same home network as your TVs, with about 5 GB free. |
+| **A computer that stays on** | No computer? See [Just a TV](#just-a-tv-no-computer-untested). Windows, Mac or Linux, on the same home network as your TVs, with about 5 GB free. |
 | **Docker** (free for home use) | [Docker Desktop](https://www.docker.com/products/docker-desktop/) for Windows and Mac: install it, restart, open it once. You don't need a Docker account. On Linux, use [Docker Engine](https://docs.docker.com/engine/install/) with the compose plugin. |
 | **A TV that can install apps** | Google TV, Android TV, Fire TV televisions, and most Fire TV Sticks, like the 4K Plus and 4K Max. The **Stick 4K Select** and the newer **Stick HD** can't. |
 | **Real-Debrid** (optional) | For streaming beyond your own files. [Get your token](https://real-debrid.com/apitoken). |
@@ -98,6 +99,37 @@ You can change all of it later: open the profile menu, then **Server dashboard**
 **On phones, tablets and laptops** there's nothing to install: open the Hearth address in the browser. On a phone, **Add to Home Screen** makes it an app.
 
 **So it's always there,** turn on **Start Docker Desktop when you sign in** in Docker's settings, and set the computer not to sleep.
+
+## Just a TV, no computer (untested)
+
+<img src="images/solo.webp" alt="New and untested: use Hearth on a TV by itself, with no computer." width="100%">
+
+> [!CAUTION]
+> **This is new and untested.** It has only run on a simulated TV so far, not on a real Fire TV or with a full-length movie. Expect rough edges, and tell whoever sent you this link what you find.
+
+You need a [Real-Debrid](https://real-debrid.com) account.
+
+1. Install **Downloader** and let it install apps, as in step 3 above.
+2. In Downloader, enter this address and install:
+   ```
+   github.com/dharmon96/hearth-updates/releases/latest/download/hearth-tv.apk
+   ```
+3. Open Hearth and choose **Use this TV on its own**.
+4. Scan the code with your phone to sign in to Real-Debrid.
+5. Choose **Add from my phone** to add the places Hearth should look for streams.
+
+| | Just a TV | With a computer |
+| --- | :---: | :---: |
+| Stream with Real-Debrid | ✓ | ✓ |
+| Your own movies and shows | | ✓ |
+| Phones, tablets and laptops | | ✓ |
+| Every screen picks up where you stopped | | ✓ |
+| Plays files your TV can't handle | | ✓ |
+| Updates itself | | ✓ |
+
+**Adding a computer later:** follow [Set it up](#set-it-up), then on the TV go to **Settings → Add a Hearth server**. If the computer is ever off, the TV keeps working with Real-Debrid and reconnects by itself.
+
+**Updating:** without a computer the app can't update itself yet. Install it again from the same address.
 
 ## What it's like
 
