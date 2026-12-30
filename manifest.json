@@ -1,0 +1,13 @@
+{
+  "app": "hearth",
+  "channel": "friends",
+  "versionCode": 69,
+  "versionName": "1.1.69",
+  "url": "https://github.com/dharmon96/hearth-updates/releases/download/v1.1.69/hearth-friends-1.1.69.tgz",
+  "sha256": "6173f96c3c273d947b9c9e2a2c5fcc0abd5562e7e75d915e0e913f8ccfb29233",
+  "size": 12834252,
+  "lockHash": "1268810c0105d9ba0693021cf8e3da80de4ae5ebc357c1eecbf3ddfb0c847ec1",
+  "publishedAt": "2026-12-30T18:30:41.082Z",
+  "notes": "Smoother playback, especially with 4K films and slow starts. Shows no longer play a film with the same name (Ted), and half-hour episodes that come in pairs are recognised. The problem report box fits phone screens. Library drives that change letter are followed. TVs always ask for the right PIN.",
+  "signature": "4FcARKK2P5e1fV3JJDy4J+z8kgYpanMJy3DEZOln9j9YJCv/SdXnTp35Fk+cXpv6I452rgimRVi3bPY48kWbAA=="
+}
