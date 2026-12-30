@@ -25,9 +25,9 @@
 | --- | --- |
 | **A computer that stays on** | Windows, Mac or Linux, on the same home network as your TVs, with about 5 GB free. |
 | **Docker** (free for home use) | [Docker Desktop](https://www.docker.com/products/docker-desktop/) for Windows and Mac: install it, restart, open it once. You don't need a Docker account. On Linux, use [Docker Engine](https://docs.docker.com/engine/install/) with the compose plugin. |
-| **A TV that can install apps** | Google TV, Android TV, Fire TV televisions, and the Fire TV Stick 4K Plus and 4K Max. The **Stick 4K Select** and the newer **Stick HD** can't. |
-| **Real-Debrid** (optional) | For streaming beyond your own files. Your token is at [real-debrid.com/apitoken](https://real-debrid.com/apitoken). |
-| **A TMDB key** (optional) | Free, for richer artwork and details: [themoviedb.org/settings/api](https://www.themoviedb.org/settings/api). |
+| **A TV that can install apps** | Google TV, Android TV, Fire TV televisions, and most Fire TV Sticks, like the 4K Plus and 4K Max. The **Stick 4K Select** and the newer **Stick HD** can't. |
+| **Real-Debrid** (optional) | For streaming beyond your own files. [Get your token](https://real-debrid.com/apitoken). |
+| **A TMDB key** (optional) | Free, for richer artwork and details. [Get a key](https://www.themoviedb.org/settings/api). |
 
 ## Set it up
 
