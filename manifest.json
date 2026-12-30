@@ -1,13 +1,13 @@
 {
   "app": "hearth",
   "channel": "friends",
-  "versionCode": 69,
-  "versionName": "1.1.69",
-  "url": "https://github.com/dharmon96/hearth-updates/releases/download/v1.1.69/hearth-friends-1.1.69.tgz",
-  "sha256": "6173f96c3c273d947b9c9e2a2c5fcc0abd5562e7e75d915e0e913f8ccfb29233",
-  "size": 12834252,
+  "versionCode": 70,
+  "versionName": "1.1.70",
+  "url": "https://github.com/dharmon96/hearth-updates/releases/download/v1.1.70/hearth-friends-1.1.70.tgz",
+  "sha256": "126088462c9655d9752c18018feb79946d635c62db5bf0ecdb3848829769de93",
+  "size": 14911056,
   "lockHash": "1268810c0105d9ba0693021cf8e3da80de4ae5ebc357c1eecbf3ddfb0c847ec1",
-  "publishedAt": "2026-12-30T18:30:41.082Z",
-  "notes": "Smoother playback, especially with 4K films and slow starts. Shows no longer play a film with the same name (Ted), and half-hour episodes that come in pairs are recognised. The problem report box fits phone screens. Library drives that change letter are followed. TVs always ask for the right PIN.",
-  "signature": "4FcARKK2P5e1fV3JJDy4J+z8kgYpanMJy3DEZOln9j9YJCv/SdXnTp35Fk+cXpv6I452rgimRVi3bPY48kWbAA=="
+  "publishedAt": "2026-12-30T20:10:52.719Z",
+  "notes": "New and untested: use Hearth on just a TV, with your own Real-Debrid account and no computer. You can add a computer later. It has only run on a simulated TV so far, so expect rough edges.\n\nAlso in this update:\n- An icon on the TV shows whether your Hearth computer is connected, and the TV tells you when it can't find it.\n- When the computer comes back, the TV reconnects by itself.\n- If the computer is off when you press play, you get a plain message and a Try again button.\n- Some movies and shows are matched to the right title more often.",
+  "signature": "NoHLpjkCdbKPoWjEeM3lPxxxR3k5E3vCCA3Va8X2CChuEPVMpDK1A9CytYkvn/1987SUK/nnoahxMakYDw1ZCQ=="
 }
