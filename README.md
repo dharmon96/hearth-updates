@@ -98,6 +98,8 @@ You can change all of it later: open the profile menu, then **Server dashboard**
 
 **On phones, tablets and laptops** there's nothing to install: open the Hearth address in the browser. On a phone, **Add to Home Screen** makes it an app.
 
+**Play on a TV from your phone:** open a movie or episode and tap the TV button. It carries on from where you were. If Hearth is closed on the TV, a Fire TV can open it by itself (new and untested); on other TVs, open Hearth and it starts there.
+
 **So it's always there,** turn on **Start Docker Desktop when you sign in** in Docker's settings, and set the computer not to sleep.
 
 ## Just a TV, no computer (untested)
@@ -125,11 +127,11 @@ You need a [Real-Debrid](https://real-debrid.com) account.
 | Phones, tablets and laptops | | ✓ |
 | Every screen picks up where you stopped | | ✓ |
 | Plays files your TV can't handle | | ✓ |
-| Updates itself | | ✓ |
+| Updates itself | ✓ | ✓ |
 
 **Adding a computer later:** follow [Set it up](#set-it-up), then on the TV go to **Settings → Add a Hearth server**. If the computer is ever off, the TV keeps working with Real-Debrid and reconnects by itself.
 
-**Updating:** without a computer the app can't update itself yet. Install it again from the same address.
+**Updating:** the app looks for a new version by itself. The first time, the TV asks you to allow Hearth to install apps; if Hearth closes when you allow it, open it again and choose **Install**. A newer Google TV installs later updates when you leave Hearth. If you installed version 1.1.70, install it once more from the address above: that one couldn't update itself yet.
 
 ## What it's like
 
