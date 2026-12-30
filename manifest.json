@@ -1,13 +1,13 @@
 {
   "app": "hearth",
   "channel": "friends",
-  "versionCode": 70,
-  "versionName": "1.1.70",
-  "url": "https://github.com/dharmon96/hearth-updates/releases/download/v1.1.70/hearth-friends-1.1.70.tgz",
-  "sha256": "126088462c9655d9752c18018feb79946d635c62db5bf0ecdb3848829769de93",
-  "size": 14911056,
+  "versionCode": 71,
+  "versionName": "1.1.71",
+  "url": "https://github.com/dharmon96/hearth-updates/releases/download/v1.1.71/hearth-friends-1.1.71.tgz",
+  "sha256": "15a9d526855cafa768521e3cbd128409fd2cb1cc084fcd8c36f241a63e0ea733",
+  "size": 14919889,
   "lockHash": "1268810c0105d9ba0693021cf8e3da80de4ae5ebc357c1eecbf3ddfb0c847ec1",
-  "publishedAt": "2026-12-30T20:10:52.719Z",
-  "notes": "New and untested: use Hearth on just a TV, with your own Real-Debrid account and no computer. You can add a computer later. It has only run on a simulated TV so far, so expect rough edges.\n\nAlso in this update:\n- An icon on the TV shows whether your Hearth computer is connected, and the TV tells you when it can't find it.\n- When the computer comes back, the TV reconnects by itself.\n- If the computer is off when you press play, you get a plain message and a Try again button.\n- Some movies and shows are matched to the right title more often.",
-  "signature": "NoHLpjkCdbKPoWjEeM3lPxxxR3k5E3vCCA3Va8X2CChuEPVMpDK1A9CytYkvn/1987SUK/nnoahxMakYDw1ZCQ=="
+  "publishedAt": "2026-12-30T20:45:41.587Z",
+  "notes": "Play on TV: open a movie or episode on your phone and tap the TV button. It starts on the TV, from where you were. If Hearth is closed there, a Fire TV can open it by itself (new and untested); on other TVs, open Hearth and it starts.\nA TV without a computer now updates its own app. If you installed 1.1.70 that way, install it once more from the same address; after that it's automatic.",
+  "signature": "QZC3OURS3SI/X36aBWAvbI92H3IW8DJo5hPwzHXRy16vagIOAbmBAjpRjTjJ1tAs/tgGgN1RunOnlQsTKa07Dw=="
 }
