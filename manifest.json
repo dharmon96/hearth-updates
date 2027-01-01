@@ -1,13 +1,13 @@
 {
   "app": "hearth",
   "channel": "friends",
-  "versionCode": 71,
-  "versionName": "1.1.71",
-  "url": "https://github.com/dharmon96/hearth-updates/releases/download/v1.1.71/hearth-friends-1.1.71.tgz",
-  "sha256": "15a9d526855cafa768521e3cbd128409fd2cb1cc084fcd8c36f241a63e0ea733",
-  "size": 14919889,
+  "versionCode": 72,
+  "versionName": "1.1.72",
+  "url": "https://github.com/dharmon96/hearth-updates/releases/download/v1.1.72/hearth-friends-1.1.72.tgz",
+  "sha256": "862d203c2a405921c54e2815a6be9a3d2d7e53941dde4cd3cbeaa2184b6ef43f",
+  "size": 15389406,
   "lockHash": "1268810c0105d9ba0693021cf8e3da80de4ae5ebc357c1eecbf3ddfb0c847ec1",
-  "publishedAt": "2026-12-30T20:45:41.587Z",
-  "notes": "Play on TV: open a movie or episode on your phone and tap the TV button. It starts on the TV, from where you were. If Hearth is closed there, a Fire TV can open it by itself (new and untested); on other TVs, open Hearth and it starts.\nA TV without a computer now updates its own app. If you installed 1.1.70 that way, install it once more from the same address; after that it's automatic.",
-  "signature": "QZC3OURS3SI/X36aBWAvbI92H3IW8DJo5hPwzHXRy16vagIOAbmBAjpRjTjJ1tAs/tgGgN1RunOnlQsTKa07Dw=="
+  "publishedAt": "2027-01-01T00:36:27.636Z",
+  "notes": "New Year's Eve countdown channel: fireworks and live weather around the world, the Times Square ball drop and midnight at home. It's on Home until noon on January 1, with an early midnight for the kids.",
+  "signature": "Q1QKDh9KGinhCV2hEDGL5Bx6HnvrU9H4ngfnI2LcyO19hs2iUcWIa28OTofK7XNng6Kb3MH/2hMYCVYfHsAqAw=="
 }
