@@ -145,6 +145,8 @@ You need a [Real-Debrid](https://real-debrid.com) account.
 
 <img src="images/family.webp" alt="Profiles for the family, and the holiday look." width="100%">
 
+**On New Year's Eve** there's a countdown channel on Home: fireworks and live weather around the world, the ball drop, and midnight at home. It runs all night, and there's an early midnight for the kids.
+
 ## Watch away from home
 
 Use [Tailscale](https://tailscale.com/download), which is free for personal use. Install it on the Hearth computer and on your phone or laptop, and sign in to the same account on both. Then open `http://<the computer's Tailscale address>:7777`.
